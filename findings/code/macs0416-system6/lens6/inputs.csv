@@ -1,0 +1,11 @@
+id,url,sha256_whole_or_header_and_rows_2300_to_2919
+Caminha16.par,https://www.fe.infn.it/astro/lensing/M0416_Caminha16/lenstool_files/MACS0416_lenstool_Caminha2016_best_params.par,61fbd589ae8fb8eddd4436e36757d88b5e5ac7bf0cc881718d4aebf54c38c184
+arcs.cat,https://www.fe.infn.it/astro/lensing/M0416_Bergamini22/obs_arcs.cat,bb70861cd29ab1b768755311375a633891d54cf2164207e54b7ad6d79732b60e
+Bergamini19.par,https://www.fe.infn.it/astro/lensing/M0416_Bergamini19/best.par,65c9378d5dc7aa0ff5fef9697495dacb3fdd933302c67c30a014a65f198fb4b3
+Bergamini20.par,https://www.fe.infn.it/astro/lensing/M0416_Bergamini20/best.par,51ac585036ac1668c86e43a50b611dc7eee15c36155cb0ea300cd2656785e441
+Bergamini22.par,https://www.fe.infn.it/astro/lensing/M0416_Bergamini22/best.par,16df3edf1ccc5a1edc17205fbdaacd2f36b37f91102124afea2e96b75c98041f
+deflect_X_arcsec,https://www.fe.infn.it/astro/lensing/M0416_Caminha16/deflect_X_arcsec.fits,86f48af3a0538ee3eb6d7f3ff48aefb05f38885a2f98d293226484cccfe0179d
+deflect_Y_arcsec,https://www.fe.infn.it/astro/lensing/M0416_Caminha16/deflect_Y_arcsec.fits,478b3aaadfb664959df4c7c26731d0f7c7cde39dc8466e31121d2d9218c6f885
+gamma,https://www.fe.infn.it/astro/lensing/M0416_Caminha16/gamma.fits,8ad440212423759f70bb27f1ff9840c81f69df3b416739b1e7617353e79a3185
+kappa,https://www.fe.infn.it/astro/lensing/M0416_Caminha16/kappa.fits,035ab9fc31342828d0561d060b7336af3b670c2b6e08ad5b6480b53ac9ddfd4c
+magnification_z2,https://www.fe.infn.it/astro/lensing/M0416_Caminha16/magnification_z2.fits,97355bc53610e84bfd86e5be397e52c9dc005b97c9fb5503f7715f09e610c948

@@ -1,0 +1,8 @@
+file,url,sha256
+multi.txt,https://canfar.net/storage/vault/file/canucs/CANUCS_DR1/lensing/macs0416/hlsp_canucs_jwst-hst_multi_macs0416-lenstool-multim_multi_v1_model.txt,ce00444dcc9239f0fd72d5fb37e35cbbea281647803ef4c30eb7b187262f5507
+best.txt,https://canfar.net/storage/vault/file/canucs/CANUCS_DR1/lensing/macs0416/hlsp_canucs_jwst-hst_multi_macs0416-lenstool-bestparam_multi_v1_model.txt,f3d9a8415044ff8d5ab4774573fcf3670c9dee9169abfca46086bdbf3dd45bed
+allmulti.txt,https://canfar.net/storage/vault/file/canucs/CANUCS_DR1/lensing/macs0416/hlsp_canucs_jwst-hst_multi_macs0416-allmultim-cat_multi_v1_model.txt,c8978003d8dd617cb980ed7ba5acde1485cd742db43846c25ed251f110dc2417
+dpl1.fits.gz,https://canfar.net/storage/vault/file/canucs/CANUCS_DR1/lensing/macs0416/hlsp_canucs_jwst-hst_multi_macs0416-dpl1-dlsds1-best-50mas_multi_v1_model.fits.gz,e4bda4a3f50252bf07dc508d48df59a6e6f0ac95e73532dd8ad8c35f8fa28c9d
+dpl2.fits.gz,https://canfar.net/storage/vault/file/canucs/CANUCS_DR1/lensing/macs0416/hlsp_canucs_jwst-hst_multi_macs0416-dpl2-dlsds1-best-50mas_multi_v1_model.fits.gz,3c02a343b0d49b09385484a0de4c420fb8b801368ba7d10962b0362b557bb3a1
+gamma.fits.gz,https://canfar.net/storage/vault/file/canucs/CANUCS_DR1/lensing/macs0416/hlsp_canucs_jwst-hst_multi_macs0416-gamma-dlsds1-best-50mas_multi_v1_model.fits.gz,9561d40a1007e6221567b477dcee3270dc6d40dcb27c2fddefb1156e6ed09827
+kappa.fits.gz,https://canfar.net/storage/vault/file/canucs/CANUCS_DR1/lensing/macs0416/hlsp_canucs_jwst-hst_multi_macs0416-kappa-dlsds1-best-50mas_multi_v1_model.fits.gz,a8597d16416777c001d7a045211fca927979f8c3121d5b4a1254e584f7c18f5e
