@@ -1,8 +1,8 @@
 ---
 id: macs0416-system6
-name: MACS J0416 System 6 transient candidate
-short_description: "Hubble saw one flash. Webb may have caught the same outburst twice."
-claim: "Pointlike brightenings at two corresponding positions on the known System 6 arc behind MACS J0416.1−2403 are a candidate multiply imaged transient, possibly a supernova."
+name: "MACS J0416 System 6: A Possible Gravitationally Lensed Supernova"
+short_description: "Hubble and Webb may have caught one stellar explosion at different stages as its light took two paths around a cluster."
+claim: "Two brightenings on mirror images of the same galaxy behind MACS J0416.1−2403 may be two views of one gravitationally lensed outburst, possibly a supernova."
 claim_type: link
 kind: Multiply imaged transient candidate
 status: candidate
@@ -173,7 +173,11 @@ reported_to: "not yet"
 
 ## Evidence
 
-**Hubble saw a point of extra light at A in September 2025. Webb saw extra light at both A and B in January 2026.** The two positions fall on mirror images of the same part of a distant galaxy. Light from one outburst could have reached us along two paths at different times. The evidence for the link is stronger than the evidence for a supernova.
+**Hubble and Webb may have caught the same distant supernova at different stages.** Hubble saw extra light at A alone in September 2025. In January 2026, Webb saw two bright spots, A and B, on mirror images of the same part of a galaxy. The gravity of the foreground cluster bends the galaxy’s light along different paths to Earth.
+
+Four models of the cluster predict that light from the same moment in the outburst would reach us **66–92 days later at B than at A**. That would let Webb see an earlier stage at B and a later one at A in a single visit. A is redder, as expected if an expanding supernova cooled between those stages. The evidence for one outburst seen twice is stronger than the evidence for a supernova. A flare from a black hole tearing apart a star could also fit the data.
+
+Supernovae with multiple distinct images are rare. For [Supernova Encore](https://doi.org/10.3847/1538-4357/ae3159), astronomers combined a measured delay with models of the foreground cluster to estimate how fast the universe is expanding today. **Here the delay is a prediction.** The two visits, 129 days apart, do not measure it or the expansion rate.
 
 The viewer marks A at upper right. B lies at lower left. The third frame shows the galaxy before the event. Bright and dark lobes near other galaxies are subtraction residuals. The [close-ups at fixed positions](https://github.com/macrogrants/skydex/blob/main/findings/assets/macs0416-system6/sequence.webp) compare the two telescopes without shifting either spot to its brightest pixel.
 
@@ -217,7 +221,9 @@ The January F150W minus F444W color is **0.96 ± 0.23 mag redder at A** than at 
 
 ### A would show a later stage than B
 
-Assume a common outburst at the **host** redshift 1.895 behind a lens at 0.396. Four [published mass models](https://www.fe.infn.it/astro/lensing/) give the following estimates without using the transient fluxes. The fixed case averages the two inferred source positions. The second case solves for a common source by minimizing image-position errors.
+If the outburst occurred in the proposed **host galaxy at redshift 1.895**, its light has traveled for about **10 billion years**. That estimate uses the same flat ΛCDM cosmology as the lens calculations (H₀ = 70 km/s/Mpc, Ωm = 0.3). The redshift comes from the galaxy. No spectrum isolates the outburst.
+
+Four [published mass models](https://www.fe.infn.it/astro/lensing/) of the foreground cluster at redshift 0.396 give the following estimates without using the transient fluxes. The fixed case averages the two inferred source positions. The second case solves for a common source by minimizing image-position errors.
 
 | Lens release | B after A, fixed (observer days) | B after A, re-solved (observer days) |
 | --- | ---: | ---: |
@@ -271,3 +277,5 @@ Run `python3 -B findings/code/macs0416-system6/run.py` from the repository root.
 ## Corrections
 
 None at initial posting, December 13, 2026 UTC.
+
+- **2026-12-13:** Highlighted the possible gravitationally lensed supernova in the title and summary. Added the light travel time at the proposed host redshift and explained why the predicted delay cannot establish an expansion rate. The measurements and candidate status are unchanged.
