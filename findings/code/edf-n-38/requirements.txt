@@ -1,0 +1,10 @@
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+astropy==8.0.3
+sep==1.4.1
+requests==2.34.2
+extinction==0.4.10
+sncosmo==2.13.2
+Pillow==13.0.0
+PyYAML>=6
